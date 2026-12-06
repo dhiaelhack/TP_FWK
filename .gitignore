@@ -1,0 +1,4 @@
+game-sousse-kombla/
+*.class
+target/
+.idea/
