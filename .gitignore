@@ -1,4 +1,8 @@
-game-sousse-kombla/
-*.class
 target/
+*.class
 .idea/
+*.iml
+*.hprof
+# the working module keeps its own git history (branches tp1-sockets, tp2-rmi);
+# the clean per-TP snapshots live in rendu/
+/game-sousse-kombla/
